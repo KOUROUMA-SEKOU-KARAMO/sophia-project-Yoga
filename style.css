@@ -800,8 +800,182 @@ line-height: 1.5;
  /* About page  */
 
   
+.hero-about{
+ padding: 0 1rem; 
+ margin-bottom: 4rem;
+ max-height: 600px; 
+
+ 
+}
+  
+.hero-about .hero-left{
+   display: grid;
+    gap: 1rem;
+} 
+.hero-about .hero-right{
+   display: none;
+}
+
+.instructors{
+    padding: 1rem;
+  
+}
+.instructors h2{
+    padding: 1rem;
+      font-size: clamp(2rem , 4vw, 3rem);
+  
+}
+
+.cards-instructors{
+     display: flex;
+     justify-content: center;
+     gap: 1rem;
+     flex-wrap: wrap;
+}
+.cards-instructors .card{
+     display: flex;
+     flex-direction: column; 
+     max-width: 350px;
+     gap: 1rem;
+     margin: 1rem 0;
+     width: 100%;
+
+}
+.cards-instructors .card-img{
+     display: flex;
+     flex-direction: column; 
+     border-radius: 10px;
+     width: 100%;
+     height: 350px;
+     overflow: hidden; 
+     
+}
+.cards-instructors .card-img img{ 
+      height: 100%;
+      width: 100%;
+}
+.cards-instructors .card-body{ 
+     display: grid;
+     gap: 1rem;
+}
+.cards-instructors .card-body h3 { 
+    text-align: start; 
+    font-weight: 500;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+.cards-instructors .card-body  .experiences { 
+    text-align: start; 
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+}
+.cards-instructors   .experiences span:last-child { 
+   border-left: 2px solid ;
+   padding-left: 1rem;
+
+}
 
 
+
+
+
+
+
+@media  screen and (min-width: 820px) {
+    .hero-about{
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         align-items: center;
+         gap: 1rem;
+         
+    }
+    .hero-about .hero-right{ 
+      display: block; 
+      height: 90%;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+    .hero-about .hero-right img{ 
+       
+       height: 100%;
+    }
+    
+}
+
+.accessibbility{
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-tertiare);
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 3rem;
+
+}
+.accessibbility h2{
+      font-size: clamp(2rem, 4vw, 3rem);
+    padding: 1rem;
+} 
+.accessibility-cards{
+   display: flex; 
+   flex-wrap: wrap;
+   padding: 1rem 0;
+   gap: 2rem; 
+   align-items: center;
+   justify-content: center;
+}
+.accessibility-card{
+   display: flex; 
+   align-items: center;
+   max-width: 150px;
+   gap: 1rem; 
+   padding-left: 1rem;
+} 
+.accessibility-card:not(:first-child){ 
+    border-left: 1px solid ;
+} 
+
+.accessibility-card svg{ 
+    display: block; 
+    width:  4rem;
+    height: 4rem; 
+
+} 
+
+@media screen and (max-width: 320px) {
+     .accessibility-card:not(:first-child){ 
+            border-left: none;
+        } 
+    
+}
+
+.studio-policies{
+    padding: 1rem;
+}
+.studio-policies h2{ 
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    text-align: start;
+    margin-bottom: 1rem;
+}
+.studio-policies .policy-cards{ 
+    display: grid;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.studio-policies .policy-card{ 
+    box-shadow: 1px 1px 2px ;
+    border-radius: 10px;
+    padding: 1rem;
+}
+.studio-policies .policy-card h3{ 
+    text-align: start;
+    padding-bottom: 1rem ; 
+    font-size: clamp(1.5rem, 4vw, 1.8rem);
+    font-weight: 500;
+
+}
 
 
 
