@@ -840,6 +840,7 @@ line-height: 1.5;
    display: grid;
     gap: 1rem;
 } 
+
 .hero-about .hero-right{
    display: none;
 }
@@ -1031,8 +1032,8 @@ line-height: 1.5;
       margin-left: 2rem;  
 
 }
-.hero-events .top-containerh1,
-.hero-events .top-containerp
+.hero-events .top-container h1,
+.hero-events .top-container p
  { 
     color: #f2f2f2;
 }
@@ -1044,6 +1045,7 @@ line-height: 1.5;
      justify-content: center; 
      justify-content: center;
      padding: 0 1rem;
+     border-radius: 0 0 10px 10px;
 
 }
 .hero-events .bottom  .bottom-container{
@@ -1210,6 +1212,7 @@ line-height: 1.5;
 .workshop-form{
     background: var(--bg-tertiare);
     padding: 1rem;
+       border-radius:  10px;
 }
 .workshop-form fieldset{ 
     padding: 1rem;
