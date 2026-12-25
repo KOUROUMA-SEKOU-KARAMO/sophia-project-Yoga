@@ -641,8 +641,10 @@ background: linear-gradient(rgba(0, 0,0, .5)),url('./imgs/yoga-workshop_c.png') 
      padding: .5rem;
 }
 .our-services .cards{ 
-    display: flex; 
-    flex-wrap: wrap;
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
    
 }
 
@@ -650,9 +652,8 @@ background: linear-gradient(rgba(0, 0,0, .5)),url('./imgs/yoga-workshop_c.png') 
     display: flex;  
     flex-direction: column;
     gap: .5rem;
-    margin-bottom: 1rem;
-         max-width: 350px;
-        width: 100%;
+    margin-bottom: 1rem; 
+        width: 90%;
         box-shadow: 1px 1px 2px ;
         padding: 1rem;
         border-radius: 5px;
@@ -679,7 +680,7 @@ line-height: 1.5;
 
 
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 821px) {
  
      .hero-services{
          padding-left: 2rem;
@@ -708,6 +709,7 @@ line-height: 1.5;
 
 
 
+
 .private-session{
     display: flex;
     /* max-width: 90vw; */
@@ -726,6 +728,7 @@ line-height: 1.5;
     gap: 1.5rem;
 
 }
+
 
 .private-session .private-detail{
     display: flex; 
@@ -749,6 +752,8 @@ line-height: 1.5;
 
 @media screen and (min-width: 769px){
      .private-session{
+        display: grid;
+        grid-template-columns: 2fr 1fr ;
          flex-direction: row; 
          justify-content: center;
      }
@@ -756,6 +761,16 @@ line-height: 1.5;
          
         font-size: clamp(2.5rem, 4vw, 3rem);
      }
+
+     .private-session .container-img{
+        width: 90%; 
+        width: 100%;  
+        border: solid 1px ;
+}
+     .private-session .container-img img{
+      
+        height: 100%;   
+}
 
 
 }
@@ -1230,6 +1245,16 @@ line-height: 1.5;
    width:max-content;
    margin: auto ;
    padding: 0 .5rem;
+    
+}
+.workshop-form button{  
+    display: grid; 
+    align-items: center;  
+    margin: auto ;
+    font-size: clamp(1.5rem , 4vw, 2rem);
+    border:none;
+    padding-inline: 2rem;
+    
     
 }
 .workshop-form fieldset input,
